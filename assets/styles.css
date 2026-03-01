@@ -1,0 +1,25 @@
+
+<style>
+/* layout */
+.block-container { padding-top: 1.5rem; padding-bottom: 2rem; max-width: 1200px; }
+h1, h2, h3 { letter-spacing: -0.02em; }
+.small-muted { color: rgba(17,24,39,0.65); font-size: 0.9rem; }
+
+/* card */
+.card {
+  background: #ffffff;
+  border: 1px solid rgba(17,24,39,0.08);
+  border-radius: 16px;
+  padding: 16px 16px 12px 16px;
+  box-shadow: 0 1px 2px rgba(0,0,0,0.04);
+}
+.card-title { font-weight: 650; margin-bottom: 6px; }
+.card-sub { color: rgba(17,24,39,0.65); font-size: 0.9rem; }
+.card-metric { font-size: 1.6rem; font-weight: 750; margin-top: 6px; }
+
+/* compact table */
+[data-testid="stDataFrame"] { border-radius: 12px; overflow: hidden; }
+
+/* sidebar */
+section[data-testid="stSidebar"] { border-right: 1px solid rgba(17,24,39,0.08); }
+</style>
